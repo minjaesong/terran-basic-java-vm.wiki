@@ -1,0 +1,63 @@
+{| class="wikitable"
+! Number
+! Vector
+! Name
+|-
+| 0
+| 00h
+| Division by zero
+|-
+| 1
+| 04h
+| Illegal operation
+|-
+| 2
+| 08h
+| Out of memory
+|-
+| 3
+| 0Ch
+| Stack overflow
+|-
+| 4
+| 10h
+| Math error
+|-
+| 5
+| 14h
+| Segmentation fault
+|-
+| 6
+| 18h
+| Keyboard press
+|-
+| 7
+| 1Ch
+| Peripheral input
+|-
+| 8
+| 20h
+| Peripheral output
+|-
+| 9
+| 24h
+| Generic interrupt
+|-
+| 10
+| 28h
+| Serial port #0
+|-
+| 11
+| 2Ch
+| Serial port #1
+|-
+| 16
+| 40h
+| Raster interrupt
+|-
+| 23
+| 5Ch
+| (highest interrupt number)
+|}
+
+* Interrupt vector is a memory address that contains a pointer to the interrupt handling code.
