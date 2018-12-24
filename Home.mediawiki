@@ -1,0 +1,2 @@
+* [[MathInsts|Math instructions lookup]]
+* [[GeneralInsts|General instructions lookup]]
